@@ -1,0 +1,1 @@
+source ~/.venvs/zmk/bin/activate #activate zmk env

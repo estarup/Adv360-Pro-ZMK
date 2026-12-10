@@ -4,6 +4,7 @@
 #include <dt-bindings/zmk/backlight.h>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/rgb.h>
+#include <behaviors/unicode.dtsi>
 
 // Layers 
 
@@ -243,6 +244,28 @@
         };
 
     };
+
+combos {
+    compatible = "zmk,combos";
+
+    combo_alt_a {
+        key-positions = <36 29>;
+        bindings = <&uc 0x00E6 0x00C6>; // æ / Æ
+    };
+
+    combo_alt_o {
+        key-positions = <36 30>;
+        bindings = <&uc 0x00F8 0x00D8>; // ø / Ø
+    };
+
+    combo_alt_e {
+        key-positions = <36 31>;
+        bindings = <&uc 0x00E5 0x00C5>; // å / Å
+    };
 };
 
+&uc {
+    default-mode = <UC_MODE_LINUX>;
+};
 
+};
